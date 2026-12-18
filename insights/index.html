@@ -1,0 +1,20 @@
+---
+layout: page
+permalink: /insights/
+title: Insights
+eyebrow: Insights
+heading: Practical advice from our engineers.
+intro: Guides, security alerts and news on networking, cyber security and IT for Western Australian businesses, written by the people doing the work.
+---
+<section class="section">
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button class="filter" data-cat="All" aria-pressed="true">All</button>
+      {% for c in site.insight_categories %}<button class="filter" data-cat="{{ c }}" aria-pressed="false">{{ c }}</button>{% endfor %}
+    </div>
+    <div class="post-grid">
+      {% for post in site.posts %}{% include post-card.html %}{% endfor %}
+    </div>
+    <p class="empty" hidden>No posts in this category yet. Check back soon.</p>
+  </div>
+</section>

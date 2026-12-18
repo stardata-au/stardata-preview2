@@ -1,0 +1,1 @@
+{% assign logo_src = logo_variant | default: site.logo %}{% if logo_src and logo_src != "" %}<img src="{{ logo_src | relative_url }}" alt="{{ site.title }}" class="logo-img" width="176" height="40">{% else %}<span class="logo-word">{{ site.title }}</span>{% endif %}

@@ -1,0 +1,53 @@
+---
+layout: page
+title: Contact
+permalink: /contact/
+eyebrow: Contact
+heading: Let's talk.
+intro: The fastest way to a useful answer is a short conversation with one of our engineers. Pick whichever suits you.
+hide_cta: true
+---
+<section class="section">
+  <div class="wrap">
+    <div class="contact-grid">
+      {% if site.bookings_url != "" %}
+      <div class="contact-card featured">
+        {% assign icon_name = "calendar" %}{% include icon.html %}
+        <h2 class="h3" style="font-size:21px">Book a 15-minute call</h2>
+        <p>Choose a time that suits you and answer a few quick questions, so the right engineer calls you already across your situation.</p>
+        <a class="btn btn-gold" href="{{ site.bookings_url }}" rel="noopener">Pick a time</a>
+      </div>
+      {% endif %}
+      <div class="contact-card{% if site.bookings_url == "" %} featured{% endif %}">
+        {% assign icon_name = "phone" %}{% include icon.html %}
+        <h2 style="font-size:21px">Call us</h2>
+        <p>Talk to someone now during business hours, Perth time.</p>
+        <a class="btn btn-navy" href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
+      </div>
+      {% if site.email != "" %}
+      <div class="contact-card">
+        {% assign icon_name = "mail" %}{% include icon.html %}
+        <h2 style="font-size:21px">Email us</h2>
+        <p>Send through the details: number of staff and sites, and what you need help with. We'll come back to you within one business day.</p>
+        <a class="btn btn-navy" href="mailto:{{ site.email }}?subject=Website%20enquiry">{{ site.email }}</a>
+      </div>
+      {% endif %}
+      {% if site.support_url != "" %}
+      <div class="contact-card">
+        {% assign icon_name = "support" %}{% include icon.html %}
+        <h2 style="font-size:21px">Existing client?</h2>
+        <p>Log a support request directly with our helpdesk so it's tracked and picked up by the team straight away.</p>
+        <a class="btn btn-navy" href="{{ site.support_url }}">Get support</a>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap contact-details">
+    <div>{% assign icon_name = "pin" %}{% include icon.html %}<span><b>Office</b><a href="{{ site.map_link }}" rel="noopener">{{ site.address }}</a></span></div>
+    <div>{% assign icon_name = "phone" %}{% include icon.html %}<span><b>Phone</b><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></span></div>
+    <div>{% assign icon_name = "clock" %}{% include icon.html %}<span><b>Hours</b>Monday to Friday, business hours (AWST)</span></div>
+  </div>
+</section>

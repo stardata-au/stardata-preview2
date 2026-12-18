@@ -1,0 +1,8 @@
+<article class="post-card" data-category="{{ post.category }}">
+  <a href="{{ post.url | relative_url }}" class="post-card-link">
+    <span class="tag">{{ post.category }}</span>
+    <h3>{{ post.title }}</h3>
+    <p>{{ post.summary | default: post.excerpt | strip_html | truncatewords: 26 }}</p>
+    <span class="meta">{{ post.date | date: "%-d %B %Y" }}{% if post.read_time %} · {{ post.read_time }} min read{% endif %}</span>
+  </a>
+</article>

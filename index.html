@@ -1,0 +1,138 @@
+---
+layout: default
+title: Managed IT, Networking & Security in Perth
+description: Perth-based managed IT, Fortinet and Meraki networking, cyber security and Telstra communications for WA businesses. 22+ years, 100+ firewalls under management.
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Perth · Western Australia</p>
+    <h1>IT and networks that <em>just work</em>, across every site.</h1>
+    <p class="lead">For more than 22 years, Stardata has kept Western Australian businesses connected and secure, from single offices to multi-site operations in mining, agribusiness, logistics and retail.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="{{ '/services/' | relative_url }}">Explore our services {% assign icon_name = "arrow" %}{% include icon.html %}</a>
+      <a class="btn btn-ghost" href="{{ '/contact/' | relative_url }}">Talk to an engineer</a>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="wrap stats-grid">
+      {% for s in site.stats %}<div class="stat"><b>{{ s.value }}</b><span>{{ s.label }}</span></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">What we do</p>
+        <h2>Four things, done properly.</h2>
+        <p class="lead">We don't try to be everything to everyone. We focus on the infrastructure your business runs on, and we manage it like it's our own.</p>
+      </div>
+    </div>
+    <div class="tiles">
+      {% for s in site.data.services %}
+      <a class="tile" href="{{ s.url | relative_url }}">
+        {% assign icon_name = s.icon %}{% include icon.html %}
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.summary }}</p>
+        <span class="link-arrow">Learn more {% assign icon_name = "arrow" %}{% include icon.html %}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="wrap why-grid">
+    <div>
+      <p class="eyebrow">Why Stardata</p>
+      <h2>Specialists, not generalists.</h2>
+      <p class="lead">Our clients range from multinational miners to 35-site retailers to regional service stations. They stay because we know their networks inside out and we answer the phone.</p>
+    </div>
+    <div class="why-list">
+      <div class="why-item">
+        <h3>{% assign icon_name = "network" %}{% include icon.html %} Fortinet &amp; Meraki specialists</h3>
+        <p>More than 100 FortiGate and Meraki firewalls under our management, from head office to the most remote site.</p>
+      </div>
+      <div class="why-item">
+        <h3>{% assign icon_name = "pin" %}{% include icon.html %} Local, WA-based team</h3>
+        <p>Engineers based in Perth who understand metro, regional and remote connectivity, and can get to site when it matters.</p>
+      </div>
+      <div class="why-item">
+        <h3>{% assign icon_name = "phone" %}{% include icon.html %} Telstra Gold Partner</h3>
+        <p>A Telstra partner since 2009 and Gold Accredited today. One point of contact for your carrier services and the network on top.</p>
+      </div>
+      <div class="why-item">
+        <h3>{% assign icon_name = "shield" %}{% include icon.html %} Security built in</h3>
+        <p>Security isn't a bolt-on. It's designed into every network, endpoint and identity setup we manage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Who we work with</p>
+        <h2>Built for multi-site, real-world operations.</h2>
+      </div>
+    </div>
+    <div class="industries">
+      {% for i in site.data.industries %}<div class="industry"><b>{{ i.name }}</b><span>{{ i.note }}</span></div>{% endfor %}
+    </div>
+    {% if site.data.clients.size > 0 %}
+    <p class="eyebrow center mt-40" style="display:block">Trusted by</p>
+    <div class="clients">{% for c in site.data.clients %}<span>{{ c.name }}</span>{% endfor %}</div>
+    {% endif %}
+  </div>
+</section>
+
+{% if site.data.testimonials.size > 0 %}
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">What clients say</p><h2>In their words.</h2></div></div>
+    <div class="quotes">
+      {% for t in site.data.testimonials %}
+      <blockquote class="quote">
+        <p>&ldquo;{{ t.quote }}&rdquo;</p>
+        <footer><b>{{ t.name }}</b>{{ t.role }}, {{ t.company }}</footer>
+      </blockquote>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">How we work</p>
+        <h2>No surprises, from first call to ongoing support.</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Review</h3><p>We look at what you have today: network, security, devices and contracts. Then we tell you plainly what's working and what isn't.</p></div>
+      <div class="step"><h3>Plan</h3><p>A prioritised roadmap with fixed scope and pricing, so you know what you're getting and why.</p></div>
+      <div class="step"><h3>Deliver</h3><p>Our own engineers do the work, staged around your operations to keep sites running.</p></div>
+      <div class="step"><h3>Manage</h3><p>Ongoing monitoring, patching and support, with regular reviews to keep everything current.</p></div>
+    </div>
+  </div>
+</section>
+
+{% if site.posts.size > 0 %}
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">Insights</p><h2>Latest from the team.</h2></div>
+      <a class="link-arrow" href="{{ '/insights/' | relative_url }}">All insights {% assign icon_name = "arrow" %}{% include icon.html %}</a>
+    </div>
+    <div class="post-grid">
+      {% for post in site.posts limit:3 %}{% include post-card.html %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% include cta.html %}

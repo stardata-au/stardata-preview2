@@ -1,0 +1,13 @@
+<section class="cta-band">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Talk to an engineer, not a salesperson.</h2>
+      <p>Tell us what's not working, or what's coming up. We'll give you a straight answer about whether we can help.</p>
+    </div>
+    <div class="cta-actions">
+      {% if site.bookings_url != "" %}<a class="btn btn-gold" href="{{ site.bookings_url }}" rel="noopener">{% assign icon_name = "calendar" %}{% include icon.html %} Book a 15-minute call</a>{% endif %}
+      <a class="btn {% if site.bookings_url != "" %}btn-ghost{% else %}btn-gold{% endif %}" href="tel:{{ site.phone_link }}">{% assign icon_name = "phone" %}{% include icon.html %} {{ site.phone }}</a>
+      {% if site.email != "" %}<a class="btn btn-ghost" href="mailto:{{ site.email }}">{% assign icon_name = "mail" %}{% include icon.html %} {{ site.email }}</a>{% endif %}
+    </div>
+  </div>
+</section>

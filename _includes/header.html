@@ -1,0 +1,26 @@
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">{% include logo.html %}</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr">Menu</span><span class="bars" aria-hidden="true"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li class="has-sub">
+          <a href="{{ '/services/' | relative_url }}"{% if page.url contains '/services/' %} aria-current="page"{% endif %}>Services</a>
+          <ul class="sub">
+            {% for s in site.data.services %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>{% endfor %}
+          </ul>
+        </li>
+        <li><a href="{{ '/about/' | relative_url }}"{% if page.url contains '/about/' %} aria-current="page"{% endif %}>About</a></li>
+        <li><a href="{{ '/insights/' | relative_url }}"{% if page.url contains '/insights/' %} aria-current="page"{% endif %}>Insights</a></li>
+        <li><a href="{{ '/contact/' | relative_url }}"{% if page.url contains '/contact/' %} aria-current="page"{% endif %}>Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="nav-phone" href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
+        {% if site.support_url != "" %}<a class="btn btn-sm btn-ghost-dark" href="{{ site.support_url }}">Get support</a>{% endif %}
+        <a class="btn btn-sm btn-gold" href="{{ '/contact/' | relative_url }}">Talk to us</a>
+      </div>
+    </nav>
+  </div>
+</header>

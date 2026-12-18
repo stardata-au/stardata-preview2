@@ -1,0 +1,22 @@
+---
+layout: page
+permalink: /services/
+title: Services
+eyebrow: Services
+heading: Everything your business runs on, managed by one team.
+intro: Four tightly connected services delivered by the same WA-based engineers, so your network, security, devices and phones work together instead of being four separate problems.
+---
+<section class="section">
+  <div class="wrap">
+    <div class="tiles">
+      {% for s in site.data.services %}
+      <a class="tile" href="{{ s.url | relative_url }}">
+        {% assign icon_name = s.icon %}{% include icon.html %}
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.summary }}</p>
+        <span class="link-arrow">Learn more {% assign icon_name = "arrow" %}{% include icon.html %}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

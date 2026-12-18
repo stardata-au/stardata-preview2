@@ -1,0 +1,51 @@
+---
+layout: page
+title: About
+permalink: /about/
+eyebrow: About Stardata
+heading: 22 years of keeping WA businesses connected.
+intro: Stardata is a Perth-based IT, networking, security and communications provider. We work with organisations that run real operations across real distances, and we take that responsibility personally.
+---
+<section class="section">
+  <div class="wrap two-col">
+    <div class="prose">
+      <h2>Our story</h2>
+      <p>For more than 22 years Stardata has supported Western Australian organisations, from multinational mining companies to schools, transport operators, retailers, wineries and fuel distributors.</p>
+      <p>Along the way we've built deep specialist skills in the platforms our clients depend on. We've been a Telstra partner since 2009 and are Gold Accredited today. We're Fortinet and Cisco Meraki specialists with more than 100 of their firewalls under our management.</p>
+      <p>We've stayed deliberately focused. Rather than chase every new service, we do four things well: managed IT, networking, cyber security and communications. And we deliver them with our own WA-based team.</p>
+    </div>
+    <div class="prose">
+      <h2>How we operate</h2>
+      <ul>
+        <li><strong>Straight answers.</strong> If something isn't worth doing, we'll tell you.</li>
+        <li><strong>Our own engineers.</strong> The people who design your network are the people who support it.</li>
+        <li><strong>Built for distance.</strong> Regional and remote sites are business as usual for us, not an exception.</li>
+        <li><strong>Long relationships.</strong> Many of our clients have been with us for years, through growth, acquisitions and new sites.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">Partners &amp; accreditations</p><h2>Backed by the platforms we specialise in.</h2></div></div>
+    <div class="partners">
+      <div class="partner"><span class="badge">Gold Accredited</span><b>Telstra</b><span>Partner since 2009</span></div>
+      <div class="partner"><span class="badge">Specialist</span><b>Fortinet</b><span>FortiGate, FortiSwitch and FortiAP design, deployment and management</span></div>
+      <div class="partner"><span class="badge">Specialist</span><b>Cisco Meraki</b><span>Meraki MX, switching and wireless, centrally managed</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">Industries</p><h2>Who we work with.</h2></div></div>
+    <div class="industries">
+      {% for i in site.data.industries %}<div class="industry"><b>{{ i.name }}</b><span>{{ i.note }}</span></div>{% endfor %}
+    </div>
+    {% if site.data.clients.size > 0 %}
+    <p class="eyebrow center mt-40" style="display:block">Trusted by</p>
+    <div class="clients">{% for c in site.data.clients %}<span>{{ c.name }}</span>{% endfor %}</div>
+    {% endif %}
+  </div>
+</section>

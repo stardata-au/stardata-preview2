@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<section class="page-hero">
+  <div class="wrap">
+    {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {% if page.intro %}<p class="lead">{{ page.intro }}</p>{% endif %}
+  </div>
+</section>
+{{ content }}
+{% unless page.hide_cta %}{% include cta.html %}{% endunless %}

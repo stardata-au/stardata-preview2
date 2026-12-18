@@ -1,0 +1,9 @@
+# Client testimonials. The homepage section appears automatically
+# once at least one entry exists. Only add quotes you have written
+# permission to publish. Example:
+#
+# - quote: "Stardata rolled out FortiGates across all of our sites without a single day of downtime."
+#   name: Jane Smith
+#   role: IT Manager
+#   company: Example Pty Ltd
+[]

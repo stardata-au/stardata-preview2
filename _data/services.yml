@@ -1,0 +1,21 @@
+# Service areas: used for the menu, homepage tiles and footer.
+- title: Managed IT & Support
+  short: Managed IT
+  url: /services/managed-it/
+  icon: support
+  summary: Proactive monitoring, patching and a local helpdesk that knows your environment, so problems get fixed before your people notice them.
+- title: Networking
+  short: Networking
+  url: /services/networking/
+  icon: network
+  summary: Fortinet and Meraki specialists designing, deploying and managing multi-site networks, SD-WAN and wireless that just work.
+- title: Cyber Security
+  short: Security
+  url: /services/cyber-security/
+  icon: shield
+  summary: Firewalls, endpoint protection, identity and Essential Eight uplift, sized for your business rather than an enterprise checklist.
+- title: Communications
+  short: Communications
+  url: /services/communications/
+  icon: phone
+  summary: Business phone systems, Teams Calling and Telstra connectivity from a Gold Accredited Telstra partner.

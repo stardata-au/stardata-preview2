@@ -1,0 +1,54 @@
+---
+layout: default
+---
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow"><a href="{{ '/services/' | relative_url }}">Services</a></p>
+    <h1>{{ page.heading | default: page.title }}</h1>
+    <p class="lead">{{ page.intro }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap service-grid">
+    <div class="prose">
+      {{ content }}
+    </div>
+    <aside class="service-aside">
+      {% if page.includes %}
+      <div class="aside-card">
+        <h2>What's included</h2>
+        <ul class="checks">
+          {% for item in page.includes %}<li>{% assign icon_name = "check" %}{% include icon.html %}<span>{{ item }}</span></li>{% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+      <div class="aside-card aside-dark">
+        <h2>Talk it through</h2>
+        <p>Not sure what you need? Ten minutes with one of our engineers usually sorts it out.</p>
+        {% if site.bookings_url != "" %}<a class="btn btn-gold btn-block" href="{{ site.bookings_url }}" rel="noopener">Book a 15-minute call</a>{% endif %}
+        <a class="btn {% if site.bookings_url != "" %}btn-ghost{% else %}btn-gold{% endif %} btn-block" href="tel:{{ site.phone_link }}">Call {{ site.phone }}</a>
+      </div>
+      <div class="aside-card">
+        <h2>Other services</h2>
+        <ul class="aside-links">
+          {% for s in site.data.services %}{% unless s.url == page.url %}<li><a href="{{ s.url | relative_url }}">{{ s.title }} {% assign icon_name = "arrow" %}{% include icon.html %}</a></li>{% endunless %}{% endfor %}
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+{% assign related = site.posts | where: "service", page.service_key %}
+{% if related.size > 0 %}
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Related insights</h2><a href="{{ '/insights/' | relative_url }}" class="link-arrow">All insights {% assign icon_name = "arrow" %}{% include icon.html %}</a></div>
+    <div class="post-grid">
+      {% for post in related limit:3 %}{% include post-card.html %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% include cta.html %}

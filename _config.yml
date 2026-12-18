@@ -1,0 +1,71 @@
+# ------------------------------------------------------------------
+# Stardata website settings
+# Most day-to-day changes (contact details, links, stats) live here.
+# After editing this file, GitHub rebuilds the site in about a minute.
+# ------------------------------------------------------------------
+
+title: Stardata
+tagline: Managed IT, networking and security for Western Australian business
+description: >-
+  Stardata is a Perth-based managed IT, networking, cyber security and
+  communications provider supporting businesses across Western Australia
+  for over 22 years.
+url: "https://stardata.com.au"
+baseurl: ""
+lang: en-AU
+timezone: Australia/Perth
+
+# Logo: drop your logo file into assets/img/ and put its path here,
+# e.g. /assets/img/stardata-logo.svg. Leave blank to use the text wordmark.
+logo: ""
+
+# ---- Contact details ---------------------------------------------
+phone: "1300 663 885"
+phone_link: "+611300663885"
+email: ""            # TODO: e.g. hello@stardata.com.au. The email button stays hidden until set
+address: "Suite 7 / 36 Cedric Street, Stirling WA 6021"
+map_link: "https://maps.google.com/?q=36+Cedric+Street+Stirling+WA+6021"
+
+# Microsoft Bookings page for "Book a 15-minute call". Hidden until set.
+bookings_url: ""     # TODO: paste your Bookings page link
+# Support link for existing clients (support email as mailto: or Autotask portal URL). Hidden until set.
+support_url: ""      # TODO: e.g. mailto:support@stardata.com.au or portal URL
+linkedin_url: ""     # TODO: LinkedIn company page
+
+# ---- Headline facts (homepage stats strip) -----------------------
+stats:
+  - value: "22+"
+    label: "years supporting WA business"
+  - value: "100+"
+    label: "FortiGate & Meraki firewalls under management"
+  - value: "Gold"
+    label: "Telstra Accredited Partner since 2009"
+  - value: "Metro & regional"
+    label: "sites supported across WA and nationally"
+
+# ---- Insights categories (used for filter buttons) ---------------
+insight_categories:
+  - Guides
+  - Security Alerts
+  - News
+  - Case Studies
+
+# ---- Build settings (leave as is) --------------------------------
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /insights/:year/:month/:title/
+      author: Stardata team
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+feed:
+  path: /insights/feed.xml
+exclude:
+  - README.md
+  - preview/

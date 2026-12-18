@@ -1,0 +1,11 @@
+# "Trusted by" client names shown on the homepage and About page.
+# The section appears automatically once at least one entry exists.
+# Uncomment each client only once they've agreed to be named publicly.
+#
+# - name: Heytesbury Holdings
+# - name: Galvins Plumbing Supplies
+# - name: Marleys Transport
+# - name: Global Advanced Metals
+# - name: Wesbeam
+# - name: Great Southern Fuel Supplies
+[]
